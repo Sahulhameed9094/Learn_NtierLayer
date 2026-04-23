@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Learn_NtierLayer", "Learn_NtierLayer.csproj", "{A304F9E5-B2A2-4B9D-BF2C-915AD9271346}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A304F9E5-B2A2-4B9D-BF2C-915AD9271346}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A304F9E5-B2A2-4B9D-BF2C-915AD9271346}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A304F9E5-B2A2-4B9D-BF2C-915AD9271346}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A304F9E5-B2A2-4B9D-BF2C-915AD9271346}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {00979EC1-4DB5-4DCF-91EC-007D31282CFD}
+	EndGlobalSection
+EndGlobal
